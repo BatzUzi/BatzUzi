@@ -1,2 +1,1 @@
-istg GitHub won't let me 
-put the image 😢💔 
+I'm going to create a new strawpage bruh 😴
